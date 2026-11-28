@@ -1,4 +1,4 @@
-### <h2 align="center"> Olá! Sou o Matheus, bem-vindo ao meu GitHub! 🤝 </h2>
+### <h2>Matheus Kipper </h2>
 <br>
 
 - 🧑🏼‍💻 Desenvolvedor Front-End
