@@ -1,8 +1,9 @@
 ### <h2>Matheus Kipper </h2>
 <br>
+Olá! 👋 Trabalho com desenvolvimento web utilizando tecnologias como Vue, React, TypeScript, Tailwind CSS e Node.js. Aqui você encontra meus projetos pessoais, estudos, experimentos e a minha evolução constante no código.<br><br>
 
-- 🧑🏼‍💻 Desenvolvedor Front-End
-- ❇️ Atualmente desenvolvo projetos com os frameworks Vue.js e React, estilizando com foco em Tailwind CSS
+<!-- - 🧑🏼‍💻 Desenvolvedor Web<br> -->
+<!-- - ❇️ Atualmente desenvolvo projetos com os frameworks Vue.js e React, estilizando com foco em Tailwind CSS -->
 - Meu portfólio: <a href='https://matheuskipper-psi.vercel.app/' target='_blank'>Clique aqui</a>
 
 
@@ -10,7 +11,8 @@
 <br>
 <div style="display: inline-block">
   <!-- <img height="220em" src="https://ghstats.dev/api/card?username=matheuskipper&theme=tokyonight"/> -->
-  <img height="220em" src="https://streak-stats.demolab.com?user=matheuskipper&theme=tokyonight"/>
+  <img height="190em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheuskipper&layout=compact&theme=dracula"/>
+  <img height="190em" src="https://streak-stats.demolab.com?user=matheuskipper&theme=dracula"/>
 </div>
 
 <!-- <div style="display: inline-block">
