@@ -11,8 +11,8 @@ Olá! 👋 Trabalho com desenvolvimento web utilizando tecnologias como Vue, Rea
 <br>
 <div style="display: inline-block">
   <!-- <img height="220em" src="https://ghstats.dev/api/card?username=matheuskipper&theme=tokyonight"/> -->
-  <img height="190em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheuskipper&layout=compact&theme=dracula"/>
-  <img height="190em" src="https://streak-stats.demolab.com?user=matheuskipper&theme=dracula"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheuskipper&layout=compact&theme=dracula"/>
+  <img height="170em" src="https://streak-stats.demolab.com?user=matheuskipper&theme=dracula"/>
 </div>
 
 <!-- <div style="display: inline-block">
