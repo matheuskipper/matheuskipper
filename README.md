@@ -4,7 +4,7 @@ Olá! 👋 Trabalho com desenvolvimento web utilizando tecnologias como Vue, Rea
 
 <!-- - 🧑🏼‍💻 Desenvolvedor Web<br> -->
 <!-- - ❇️ Atualmente desenvolvo projetos com os frameworks Vue.js e React, estilizando com foco em Tailwind CSS -->
-- Meu portfólio: <a href='https://matheuskipper-psi.vercel.app/' target='_blank'>Clique aqui</a>
+[![Meu Portfólio](https://img.shields.io/badge/Meu_Portfólio-Clique_aqui-2E7AFF?style=for-the-badge)](https://matheuskipper-psi.vercel.app/)
 
 
 
