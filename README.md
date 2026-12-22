@@ -13,7 +13,7 @@ Graduado em `Análise e Desenvolvimento de Sistemas` na Uniritter (2023-2025) e 
 <div style="display: inline-block">
   
   <!-- <img height="220em" src="https://ghstats.dev/api/card?username=matheuskipper&theme=tokyonight"/> -->
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheuskipper&layout=compact&theme=dark"/>
+  <!-- <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheuskipper&layout=compact&theme=dark"/> -->
   <img height="150em" src="https://streak-stats.demolab.com?user=matheuskipper&theme=dark"/>
 </div>
 
